@@ -36,6 +36,11 @@ ol li,ul li{margin:4px 0}
 .note{font-size:14px;color:var(--muted)}
 footer{background:var(--navy);color:#c6d0df;margin-top:40px;padding:26px 0;font-size:15px}
 footer a{color:#fff}
+.points{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px;margin:12px 0}
+.point{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);border-radius:10px;padding:14px 16px}
+.point b{color:var(--navy)}.point p{margin:6px 0;font-size:15px}.point span{font-size:13px;color:var(--muted)}
+ul.checklist{list-style:none;padding:0;columns:2;column-gap:24px}ul.checklist li{padding:4px 0 4px 26px;position:relative;break-inside:avoid}
+ul.checklist li:before{content:"";position:absolute;left:0;top:8px;width:14px;height:14px;border:2px solid var(--navy);border-radius:3px}
 .gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:14px}
 .gallery figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden}
 .gallery img{width:100%;height:190px;object-fit:cover}
@@ -51,21 +56,21 @@ footer a{color:#fff}
 .case-imgs.three{grid-template-columns:1fr 1fr 1fr}
 .case-imgs img{width:100%;height:170px;object-fit:cover;border-radius:8px}
 .lesson{background:#f2f6fb;border-left:4px solid var(--navy);padding:10px 14px;border-radius:0 8px 8px 0;font-size:15px}
-@media(max-width:700px){.two,.book,.bio,.case-imgs,.case-imgs.three{grid-template-columns:1fr}.book img{max-width:200px}.hero h1{font-size:27px}}
+@media(max-width:700px){ul.checklist{columns:1}.two,.book,.bio,.case-imgs,.case-imgs.three{grid-template-columns:1fr}.book img{max-width:200px}.hero h1{font-size:27px}}
 </style>
 </head>
 <body>
 <header class="top"><div class="wrap">
 <a class="brand" href="#">Hicham Zein Eddine <span>· Formation</span></a>
-<nav><a href="#formation">Formation</a><a href="#formateur">Formateur</a><a href="#qualifications">Qualifications</a><a href="#projets">Projets</a><a href="#etude">Étude</a><a href="#cas">Cas vécus</a><a href="#manuel">Manuel</a><a href="#contact">Contact</a></nav>
+<nav><a href="#formation">Formation 1</a><a href="#formation2">Formation 2</a><a href="#formateur">Formateur</a><a href="#qualifications">Qualifications</a><a href="#projets">Projets</a><a href="#cas">Cas vécus</a><a href="#manuel">Manuel</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <div class="hero"><div class="wrap">
-<div class="kicker">Formation en entreprise · Laval (Québec)</div>
+<div class="kicker">Deux formations en entreprise · Laval (Québec)</div>
 <h1>Fondations de structures d'acier : implantation et installation des boulons d'ancrage</h1>
 <p>Une formation pratique pour poser des boulons d'ancrage justes du premier coup : lire le plan, fixer le gabarit, respecter les tolérances et repérer les erreurs avant le bétonnage.</p>
 <a class="btn" href="#contact">Demander une soumission</a>
-<a class="btn alt" href="#formation">Voir le contenu</a>
+<a class="btn alt" href="#formation2">Formation 2 : inspection avant bétonnage</a>
 </div></div>
 
 <main class="wrap">
@@ -83,7 +88,8 @@ footer a{color:#fff}
 </section>
 
 <section id="formation">
-<h2>La formation</h2>
+<div class="kicker" style="color:#8a5a00">Formation 1</div>
+<h2>Boulons d'ancrage : implantation et installation</h2>
 <p>Deux formats, donnés dans les locaux du client ou dans un centre de formation.</p>
 <div class="two">
 <div class="card"><h3>Option A — 3 heures</h3>
@@ -218,21 +224,59 @@ footer a{color:#fff}
 </div>
 </section>
 
-<section id="etude">
-<h2>Étude de cas : 9 points d'arrêt avant le bétonnage</h2>
-<p>Le formateur a résumé sa méthode de chantier dans une étude de cas soumise au congrès annuel 2027 de la Société canadienne de génie civil (SCGC / CSCE, Calgary) : <em>Nine Pre-Pour Hold Points for Cast-In Anchor Bolts on Steel-Structure Foundations</em>. Ces neuf vérifications, appliquées sur ses chantiers au Qatar, aux Émirats arabes unis et au Canada, forment l'ossature de la formation. Aucun béton n'est coulé avant l'inspection et l'approbation par le consultant.</p>
+<section id="formation2">
+<div class="kicker" style="color:#8a5a00">Formation 2</div>
+<h2>Inspection avant bétonnage : les 9 points d'arrêt</h2>
+<p>Une formation sur la vérification des fondations, du piquetage jusqu'à l'acceptation après bétonnage. Elle enseigne à inspecter chaque étape, à documenter la preuve et à arrêter le travail tant qu'un point n'est pas conforme. Règle de base : aucun béton n'est coulé avant l'inspection et l'approbation.</p>
+<p>Elle vient de l'étude de cas du formateur soumise au congrès annuel 2027 de la Société canadienne de génie civil (SCGC / CSCE, Calgary) : <em>Nine Pre-Pour Hold Points for Cast-In Anchor Bolts on Steel-Structure Foundations</em>. La méthode a été appliquée sur ses chantiers au Qatar, aux Émirats arabes unis et au Canada.</p>
+
 <table>
-<tr><th style="width:40%">Point d'arrêt</th><th style="width:30%">Responsable</th><th>Preuve</th></tr>
-<tr><td>1. Implantation et excavation</td><td>Arpenteur, ingénieur de chantier</td><td>Rapport d'implantation</td></tr>
-<tr><td>2. Acceptation du fond de fouille</td><td>Laboratoire, consultant</td><td>Essai de densité, demande d'inspection</td></tr>
-<tr><td>3. Béton de propreté</td><td>Arpenteur, consultant</td><td>Demande d'inspection, bon de livraison</td></tr>
-<tr><td>4. Implantation de la semelle et coffrage</td><td>Arpenteur, ingénieur de chantier</td><td>Fiche de contrôle d'arpentage</td></tr>
-<tr><td>5. Armature</td><td>Ingénieur de chantier, consultant</td><td>Demande d'inspection</td></tr>
-<tr><td>6. Pose des boulons d'ancrage sur gabarit</td><td>Ingénieur de chantier, arpenteur</td><td>Relevé des ancrages</td></tr>
-<tr><td>7. Vérification finale avant bétonnage</td><td>Consultant</td><td>Liste de contrôle signée</td></tr>
-<tr><td>8. Bétonnage et essais</td><td>Ingénieur de chantier, laboratoire</td><td>Bons de livraison, affaissement, éprouvettes</td></tr>
-<tr><td>9. Acceptation après bétonnage</td><td>Arpenteur, ingénieur résident</td><td>Relevé des ancrages, résultats du laboratoire</td></tr>
+<tr><th>Titre</th><td>Inspection et points de vérification avant bétonnage des fondations</td></tr>
+<tr><th>Clientèle</th><td>Surveillants et inspecteurs de chantier, techniciens en génie civil, contremaîtres, chargés de projet, représentants du client ou du consultant</td></tr>
+<tr><th>Durée</th><td>3 heures : théorie, photos de chantier et études de cas</td></tr>
+<tr><th>Groupe</th><td>6 à 12 participants</td></tr>
+<tr><th>Lieu</th><td>Dans les locaux du client ou dans un centre de formation</td></tr>
+<tr><th>Langue</th><td>Français ; anglais ou arabe sur demande</td></tr>
+<tr><th>Prix</th><td>Mêmes conditions que la formation 1 : soumission sur demande</td></tr>
+<tr><th>Préalables</th><td>Savoir lire un plan de fondation simple</td></tr>
+<tr><th>Évaluation</th><td>Quiz écrit (seuil 70 %)</td></tr>
+<tr><th>Remis</th><td>Liste de contrôle avant bétonnage à signer, tableau des responsables et des preuves, attestation</td></tr>
+<tr><th>Support</th><td>Présentation en préparation</td></tr>
 </table>
+
+<div class="card">
+<h3>Objectif général</h3>
+<p>À la fin de la formation, le participant inspecte une fondation à chacun des 9 points d'arrêt, repère les non-conformités, exige les corrections et documente l'acceptation avant de permettre le bétonnage.</p>
+</div>
+
+<h3 style="margin-top:22px">Contenu détaillé : les 9 points d'arrêt</h3>
+<div class="points">
+<div class="point"><b>1. Implantation et excavation</b><p>Piquets aux quatre coins, avec l'espace de travail nécessaire au coffrage. Vérification de la profondeur d'excavation.</p><span>Responsable : arpenteur, ingénieur de chantier · Preuve : rapport d'implantation</span></div>
+<div class="point"><b>2. Acceptation du fond de fouille</b><p>Fond nivelé et compacté. Résultats des essais de densité vérifiés ; fond comparé à la conception de la fondation.</p><span>Responsable : laboratoire, consultant · Preuve : essai de densité, demande d'inspection</span></div>
+<div class="point"><b>3. Béton de propreté</b><p>Coins tracés par l'arpenteur. Film de polyéthylène pour limiter la perte d'eau du béton dans le sol. Épaisseur, résistance et type de ciment selon le devis.</p><span>Responsable : arpenteur, consultant · Preuve : demande d'inspection, bon de livraison</span></div>
+<div class="point"><b>4. Implantation de la semelle et coffrage</b><p>Quatre coins et un repère de niveau. Coffrage aux dimensions et à la hauteur du plan, contreventé et serré pour résister à la poussée et à la vibration du béton.</p><span>Responsable : arpenteur, ingénieur de chantier · Preuve : fiche de contrôle d'arpentage</span></div>
+<div class="point"><b>5. Armature</b><p>Diamètre, nombre, espacement, disposition et chevauchements dans les deux sens. Conduites et manchons traversant la semelle. Enrobage selon le plan, avec cales de béton.</p><span>Responsable : ingénieur de chantier, consultant · Preuve : demande d'inspection</span></div>
+<div class="point"><b>6. Pose des boulons d'ancrage</b><p>Boulons tenus dans un gabarit identique à la plaque d'assise, avec écrou et rondelle dessus et dessous, attachés à l'armature en plusieurs points. Pas de soudure sans l'approbation du concepteur.</p><span>Responsable : ingénieur de chantier, arpenteur · Preuve : relevé des ancrages</span></div>
+<div class="point"><b>7. Vérification finale avant bétonnage</b><p>Position selon les coordonnées, nombre, diamètre, orientation, saillie, enfouissement, niveau, alignement, verticalité, filets protégés, stabilité de l'ensemble. Le consultant inspecte et approuve.</p><span>Responsable : consultant · Preuve : liste de contrôle signée</span></div>
+<div class="point"><b>8. Bétonnage et essais</b><p>Béton selon le mélange du devis. Essai d'affaissement et éprouvettes pour les essais de résistance. Le vibrateur ne touche pas les ancrages. Un écart relevé pendant que le béton est encore frais est corrigé avant la prise, puis revérifié.</p><span>Responsable : ingénieur de chantier, laboratoire · Preuve : bons de livraison, affaissement, éprouvettes</span></div>
+<div class="point"><b>9. Acceptation après bétonnage</b><p>Relevé de la position et du niveau du dessus des ancrages. Écarts hors tolérance soumis au consultant. Ruban retiré le lendemain, cure humide pendant la durée prévue au devis.</p><span>Responsable : arpenteur, ingénieur résident · Preuve : relevé des ancrages, résultats du laboratoire</span></div>
+</div>
+
+<div class="card">
+<h3>Liste de contrôle finale (remise aux participants)</h3>
+<ul class="checklist">
+<li>Position du groupe d'ancrages conforme aux coordonnées</li>
+<li>Nombre, diamètre et orientation selon le plan</li>
+<li>Enfouissement, saillie et niveau vérifiés</li>
+<li>Alignement et verticalité vérifiés</li>
+<li>Gabarit, écrous et rondelles bien serrés</li>
+<li>Armature et enrobage vérifiés</li>
+<li>Coffrage contreventé et serré</li>
+<li>Filets intacts et protégés</li>
+<li>Fondation propre</li>
+</ul>
+<p class="note">Signatures : arpenteur, ingénieur de chantier, consultant.</p>
+</div>
 </section>
 
 <section id="cas">
