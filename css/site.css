@@ -60,3 +60,5 @@ ul.checklist li:before{content:"";position:absolute;left:0;top:8px;width:14px;he
 .fund{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
 .fund .card{margin:0}.fund h3 a{color:var(--navy);text-decoration:none}.fund h3 a:hover{text-decoration:underline}
 .fund .big{font-size:22px;font-weight:800;color:#8a5a00;margin:2px 0 6px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+@media(max-width:600px){table{font-size:14px}th,td{padding:7px 8px}.hero h1{font-size:27px}}
